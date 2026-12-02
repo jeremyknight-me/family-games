@@ -7,6 +7,12 @@ Unless otherwise noted, all changes made by [@jeremyknight-me](https://github.co
 
 ---
 
+## Unreleased
+
+### Changed
+
+- Upgraded projects, Blazor packages, and container images to .NET 11.
+
 ## v1.1.4
 
 ### Changed

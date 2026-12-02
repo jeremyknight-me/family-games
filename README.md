@@ -44,6 +44,8 @@ services:
 
 ## Developer Instructions
 
+Building from source requires the .NET 11 SDK. Docker builds use the .NET 11 SDK and ASP.NET Core runtime images.
+
 For all commands below. replace `1.2.3` with the version you are working on.
 
 ### Build
